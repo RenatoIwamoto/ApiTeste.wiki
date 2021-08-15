@@ -59,3 +59,5 @@ Em seguida, clique com o botão direito em cima do projeto "WebApplicationTeste"
 Após isso, rode o projeto, apertando F5 ou clicando em Iniciar.
 
 O banco de dado foi mapeado com o ORM Entity Core. Certifique-se de tê-lo instalado na máquina.
+
+Caso dê algum erro de execução, basta limpar a solução, dar um rebuild na mesma e rodar novamente.
