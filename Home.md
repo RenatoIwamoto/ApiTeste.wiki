@@ -28,6 +28,7 @@ CREATE TABLE Produto(
 	IdCategoria INT NOT NULL,
 
 )
+
 GO
 
 
