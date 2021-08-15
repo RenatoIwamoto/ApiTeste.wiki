@@ -27,10 +27,14 @@ GO
 
 Para rodar o projeto, abra o Visual Studio Community
 
-Clique o botão direito na solução (ApiTeste)
+Clique com o botão direito na solução (ApiTeste)
+
 Clique em propriedades
+
 Na caixa que se abrirá, selecione o radio Button "Vários projetos de inicialização"
+
 Selecione a Ação "INICIAR" para ambos os projetos (ApiTeste e WebApplicationTeste)
+
 Clique em OK.
 
 Após isso, rode o projeto, apertando F5 ou clicando em Iniciar.
