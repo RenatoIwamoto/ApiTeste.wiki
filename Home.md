@@ -25,7 +25,8 @@ GO
 
 --------------------------------------------------------------------
 
-Para rodar o projeto, abra o Visual Studio Community:
+Para rodar o projeto, abra o Visual Studio Community
+
 Clique o botão direito na solução (ApiTeste)
 Clique em propriedades
 Na caixa que se abrirá, selecione o radio Button "Vários projetos de inicialização"
