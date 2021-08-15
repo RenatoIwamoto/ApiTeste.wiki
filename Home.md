@@ -37,6 +37,8 @@ Selecione a Ação "INICIAR" para ambos os projetos (ApiTeste e WebApplicationTe
 
 Clique em OK.
 
+Em seguida, clique com o botão direito em cima do projeto "WebApplicationTeste" e selecione a opção "Definir como projeto de inicialização".
+
 Após isso, rode o projeto, apertando F5 ou clicando em Iniciar.
 
 O banco de dado foi mapeado com o ORM Entity Core. Certifique-se de tê-lo instalado na máquina.
